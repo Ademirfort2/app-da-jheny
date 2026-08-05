@@ -1,0 +1,26 @@
+{
+  "name": "PromptForge AI Ultimate",
+  "short_name": "PromptForge",
+  "description": "O melhor gerador de prompts com IA - Crie, analise e otimize prompts para qualquer modelo de Inteligência Artificial",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f0f1a",
+  "theme_color": "#0ea5e9",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["productivity", "utilities"],
+  "lang": "pt-BR"
+}
